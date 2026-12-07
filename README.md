@@ -1,30 +1,14 @@
-### Hello there 👋
+# Mohith G
 
-- 🔭 I’m a full stack engineer getting my hands dirty with datascience especially forecasting.
-- 👯 I’m looking to collaborate on any and all tools which makes lives easy and better. Feel free to [reach out](https://www.mohithg.com) to me.
+**AI-native engineering leader · I still ship product** · Bengaluru, India
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=mohithg&no-frame=true&no-bg=true&theme=darkhub&title=Commit,PR,Repo,Issue)](https://github.com/ryo-ma/github-profile-trophy)
+I make engineering teams AI-native. Agents carry whole tickets through the process your company already trusts: your docs, your conventions, your CI, your security checks and your review rules. Your people spend their time on the calls only they can make. A small team ships like a large one, and the quality bill does not arrive later.
 
+I've been building products for 11+ years at YC-backed startups. I'm the first engineer at [PortfolioPilot](https://portfoliopilot.com), I was a founding engineer at IntuitionAI (acquired by Domino Data Lab), and I shipped early at Navya, Rippling and AthenaHealth. I also built one of the first ChatGPT plugins.
 
-<p align="center"> 
-<a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mohithg" alt="mohithg" /></a>
-</p>
+I'm open to CTO, technical co-founder and founding engineering roles.
 
-
-<p align="center"> 
-<img src="https://profile-counter.glitch.me/mohithg/count.svg">  
-counting of visitors to this page in this section started from September 1, 2023
-
-
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mohithg&show_icons=true&locale=en&layout=compact" alt="mohithg" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mohithg&show_icons=true&locale=en" alt="mohithg" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mohithg&" alt="mohithg" /></p>
-
-
-
-<!--
-**mohithg/mohithg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
+- 🌐 **[mohithg.com](https://mohithg.com)**: my work, my writing, and how I'd set this up for your team
+- 🤖 **[What I can do for your team](https://mohithg.com/ai-native)**: one ticket through your process
+- ✍️ **[Writing](https://mohithg.com/writing)**: agents, evals, and running models in production
+- 💼 **[LinkedIn](https://www.linkedin.com/in/mohithg)** · ✉️ **[mohithgm@gmail.com](mailto:mohithgm@gmail.com)**
